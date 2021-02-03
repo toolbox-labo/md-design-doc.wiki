@@ -5,14 +5,11 @@
   - The definition of quality will be described later.
 - Here, we describe the requirements for providing higher quality IT services in promoting our business.
 
-# Stakeholder requirements
-Our system development team interprets business requirements as follows.
-
-"Quality" is of a nature that is guaranteed in our team's software quality assurance efforts.
-Specifically, it has the property of being guaranteed as a result of each process based on the V-model.
-
-In each process based on the V-model, the following are particularly important efforts to ensure quality.
-・Test
-・Review
-
-I would like to put into practice efforts to ensure that these are properly implemented in each process.
+# Stakeholder Requirements
+- Our system development team interprets business requirements as follows.
+- "Quality" is of a nature that is guaranteed in our team's software quality assurance efforts.
+- Specifically, it has the property of being guaranteed as a result of each process based on the V-model.
+- In each process based on the V-model, the following are particularly important efforts to ensure quality.
+  - Test
+  - Review
+- I would like to put into practice efforts to ensure that these are properly implemented in each process.
